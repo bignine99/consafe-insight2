@@ -1,0 +1,8 @@
+
+{
+  "name": "ConSafe Insight - 건설현장 위험요인 AI 분석",
+  "description": "건설현장 사진을 분석하여 산업안전보건법 기준에 따른 위험 요소를 식별하고 현장 자재 관리 및 안전 수칙 준수 여부를 평가하는 AI 웹 애플리케이션입니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
