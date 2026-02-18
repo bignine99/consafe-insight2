@@ -2,9 +2,9 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { AnalysisResult } from "../types";
 
-export const analyzeFireRisk = async (imageBuffer: string): Promise<AnalysisResult> => {
-  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
-  const model = 'gemini-3-flash-preview';
+export const analyzeFireRisk = async (imageBuffer: string, apiKey: string): Promise<AnalysisResult> => {
+  const ai = new GoogleGenAI({ apiKey });
+  const model = 'gemini-2.0-flash';
 
   const prompt = `
     당신은 대한민국 '산업안전보건' 전문가이자 건설현장 안전 진단 AI입니다. 제공된 건설현장 이미지를 분석하여 위험 요소를 식별하고 안전 등급을 산정하십시오.
